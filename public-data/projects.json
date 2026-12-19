@@ -1,5 +1,47 @@
 [
   {
+    "id": "1ca16797-b73a-4cd9-80ff-b2f37120bc5e",
+    "slug": "daftar",
+    "title": "Daftar",
+    "subtitle": "",
+    "client": "دفتر - Daftar",
+    "category": "Business App",
+    "location": "",
+    "completionDate": "2026-11-24",
+    "featured": true,
+    "published": true,
+    "websiteUrl": "https://daftarapp.co",
+    "description": "Daftar is our own product: a simple work ledger for any business. Record income and expenses, track projects and clients, and see where your money goes, all from your phone, in Arabic. It works on the web and is coming to the App Store and Google Play. Free during the launch period.\n\nTry it at daftarapp.co",
+    "overview": "Daftar is an accounting app we built for small businesses in Jordan and the Arab world. One place to record income and expenses, run the team's attendance and pay, issue invoices, sell from a point of sale and track stock. Arabic first, and it works on phone and computer.",
+    "challenge": "Most small businesses still run their money on paper notebooks, WhatsApp messages and memory. Accounting software is usually complex, in English, and built for accountants, not for the owner who just wants to know what came in, what went out, and who owes what.",
+    "solution": "We designed Daftar around how owners actually talk about their work: add an expense, log who came today, send an invoice on WhatsApp. Big clear buttons, Arabic wording, voice and photo input, and a cash radar that warns before money runs short.",
+    "results": [],
+    "services": [
+      "Product Design",
+      "Web App",
+      "Mobile App"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Supabase",
+      "Capacitor",
+      "PWA"
+    ],
+    "cover": "/uploads/projects/1797689642343-30349c88ae3edea9.png",
+    "gallery": [
+      "/uploads/projects/1797689651623-cf3cd01e12447ec0.jpg",
+      "/uploads/projects/1797689651619-dad6de9645720c21.jpg",
+      "/uploads/projects/1797689651616-5599f561643f8a62.jpg",
+      "/uploads/projects/1797689651613-011d116e4ce30c4d.jpg"
+    ],
+    "seoTitle": "Daftar",
+    "seoDescription": "Daftar is our own product: a simple work ledger for any business. Record income and expenses, track projects and clients, and see where your money goes, all from your phone, in Arabic. It works on the web and is coming to the App Store and Google Play. Free during the launch period.\n\nTry it at daftarapp.co",
+    "sortOrder": 0,
+    "createdAt": "2026-12-19T14:14:34.616Z",
+    "updatedAt": "2026-12-19T14:14:34.616Z",
+    "deletedAt": null
+  },
+  {
     "id": "a79cd360-63f1-44db-833c-4c8b2b9f7f28",
     "slug": "morii-villas",
     "title": "morii villas",
@@ -251,13 +293,13 @@
       "ScrollToPlugin)",
       "Canvas 2D"
     ],
-    "cover": "/uploads/projects/1791493126598-cc6c74b3a7dfd799.png",
+    "cover": "/uploads/projects/1794829914090-f57a3f6939618c75.jpg",
     "gallery": [],
     "seoTitle": "South Axis",
     "seoDescription": "A bilingual Arabic/English website for South Axis (محور الجنوب), a structural-steel contracting company in Amman, built around a custom animated 3D steel-structure graphic.",
     "sortOrder": 0,
     "createdAt": "2026-10-08T19:57:51.367Z",
-    "updatedAt": "2026-10-08T20:58:48.729Z",
+    "updatedAt": "2026-11-16T11:51:56.105Z",
     "deletedAt": null
   }
 ]
